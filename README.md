@@ -80,7 +80,7 @@ I think it is increasingly important that actual systems architecture is underst
 
 | Area | Tools |
 |---|---|
-| Programming | Python, C/C++, MATLAB, Rust, Haskell |
+| Programming | Python, C/C++, MATLAB, Rust, Haskell, Lean |
 | Machine learning | PyTorch, TensorFlow, Scikit-learn, NumPy/SciPy, OpenCV |
 | Robotics | MuJoCo, Isaac Sim, Isaac Lab, Gazebo, ROS |
 | Quantum Computing | Qiskit, PennyLane, Cirq, IBM Quantum |
