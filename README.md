@@ -96,4 +96,4 @@ I think it is increasingly important that actual systems architecture is underst
 - [Substack (updates coming soon!)](https://substack.com/@ruchaagashe144)
 - [YouTube channel](https://www.youtube.com/@inexplicable_entity)
 - [YouTube playlists](https://www.youtube.com/@inexplicable_entity/playlists)
-- [Personal Website/Blog] (coming soon!)
+- [Personal Website/Blog] (http://ruchaagashe.com/writing)
