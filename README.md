@@ -5,7 +5,7 @@
 
 I love Mathematics and Computer Science (and Physics) - in particular, the intersection of any two (or all three) of these subjects. I am, constantly, pursuing too many interests all at once, however I am always busy with exploring my ideas and curiosities.
 
-Recently what has fascinated me is Physical AI and sim-to-real, AI alignment and Mechanistic Interpretability, and spacecraft (anything with a decent amount of Mathematics!) I've explored computational fluid dynamics, specifically simulating wind fields for a drone research project, as well as the Algorithmic Trading (as I have been exposed to it a lot lately!), PDE control in robotics, rocket engine design... the list just goes on!
+Recently what has fascinated me is Physical AI and sim-to-real, AI alignment and Mechanistic Interpretability, and spacecraft (anything with a decent amount of Mathematics!) I've explored computational fluid dynamics, specifically simulating wind fields for a drone research project, as well as the Algorithmic Trading (as I have been exposed to it a lot lately!), PDE control in robotics... the list just goes on!
 
 
 
